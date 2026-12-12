@@ -1,0 +1,14 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --afc-primary: #D71920;
+  --afc-secondary: #0F172A;
+}
+
+@layer utilities {
+  .afc-gradient {
+    background: linear-gradient(135deg, var(--afc-primary, #D71920) 0%, #991B1B 100%);
+  }
+}
